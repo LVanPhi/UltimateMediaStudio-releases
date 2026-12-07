@@ -1,0 +1,109 @@
+Ultimate Media Studio — Giấy phép Phi thương mại, Chia sẻ tương tự
+(Non-Commercial Share-Alike License) — phiên bản 1.0
+
+Copyright (c) 2026 Chủ sở hữu dự án Ultimate Media Studio.
+
+"Phần mềm" là mã nguồn, bản build, biểu tượng, hình ảnh và tài liệu của Ultimate Media
+Studio. "Bản sửa đổi" là bất kỳ tác phẩm nào được sửa từ Phần mềm hoặc chứa một phần
+Phần mềm. "Bạn" là người hoặc tổ chức nhận Phần mềm theo giấy phép này.
+
+1. ĐƯỢC PHÉP
+   Bạn được dùng, đọc, học, nghiên cứu, sửa đổi Phần mềm và chia sẻ miễn phí Phần mềm
+   hoặc Bản sửa đổi, miễn là bạn tuân thủ các điều 2, 3 và 4.
+
+2. KHÔNG ĐƯỢC DÙNG VÀO MỤC ĐÍCH THƯƠNG MẠI
+   Bạn không được, khi chưa có văn bản đồng ý của chủ sở hữu:
+   a) bán, cho thuê hay cấp phép có thu phí Phần mềm hoặc Bản sửa đổi;
+   b) thu tiền để tải về, cài đặt, kích hoạt hay truy cập Phần mềm hoặc Bản sửa đổi;
+   c) đưa Phần mềm hoặc Bản sửa đổi (toàn bộ hay một phần) vào sản phẩm hay dịch vụ
+      có thu phí.
+   Nhận đóng góp tự nguyện không bắt buộc thì không bị coi là thương mại. Video, âm
+   thanh do Phần mềm tạo ra không thuộc phạm vi giấy phép này.
+
+3. CHIA SẺ TƯƠNG TỰ — BẢN SỬA ĐỔI PHẢI CÔNG KHAI
+   Khi bạn đưa một Bản sửa đổi cho bất kỳ ai khác (gửi file, đăng tải, cài cho người
+   khác dùng...), bạn phải:
+   a) công bố công khai, miễn phí, toàn bộ mã nguồn của Bản sửa đổi đó (ví dụ trên một
+      kho mã công khai), và chỉ rõ nơi lấy mã nguồn kèm theo bản được chia sẻ;
+   b) cấp phép Bản sửa đổi theo đúng giấy phép này, không thêm điều kiện nào hạn chế
+      quyền của người nhận;
+   c) ghi rõ bạn đã thay đổi những gì và vào thời điểm nào.
+   Bản sửa đổi bạn chỉ dùng riêng cho mình và không đưa cho ai thì không bắt buộc
+   công bố.
+
+4. GHI NGUỒN
+   Mọi bản sao và Bản sửa đổi phải giữ nguyên thông báo bản quyền này, toàn văn giấy
+   phép này và ghi rõ có nguồn gốc từ Ultimate Media Studio.
+
+5. CHẤM DỨT
+   Nếu bạn vi phạm giấy phép, quyền của bạn chấm dứt. Quyền được khôi phục nếu bạn
+   khắc phục vi phạm trong vòng 30 ngày kể từ khi được thông báo. Người đã nhận Phần
+   mềm từ bạn một cách hợp lệ vẫn giữ quyền của họ.
+
+6. GIẤY PHÉP THƯƠNG MẠI
+   Muốn dùng Phần mềm vào mục đích thương mại, hãy liên hệ chủ sở hữu để xin giấy phép
+   riêng.
+
+7. KHÔNG BẢO ĐẢM
+   Phần mềm được cung cấp "NGUYÊN TRẠNG", không kèm bất kỳ bảo đảm nào, rõ ràng hay
+   ngụ ý. Chủ sở hữu không chịu trách nhiệm cho bất kỳ thiệt hại nào phát sinh từ việc
+   sử dụng Phần mềm.
+
+8. THÀNH PHẦN BÊN THỨ BA
+   Python, PySide6/Qt, yt-dlp, FFmpeg, psutil, requests, PyInstaller... giữ giấy phép
+   riêng của chúng, không thuộc giấy phép này. Xem THIRD_PARTY_NOTICES.md.
+
+Nếu bản tiếng Việt và bản tiếng Anh dưới đây khác nhau, bản tiếng Việt được ưu tiên.
+
+===============================================================================
+
+Ultimate Media Studio Non-Commercial Share-Alike License, version 1.0
+
+Copyright (c) 2026 The owner of the Ultimate Media Studio project.
+
+"Software" means the source code, builds, icons, images and documentation of
+Ultimate Media Studio. "Modified Version" means any work modified from, or containing
+any part of, the Software. "You" means the person or organization receiving the
+Software under this license.
+
+1. PERMISSIONS. You may use, read, study, research and modify the Software, and share
+   the Software or Modified Versions free of charge, provided you comply with
+   sections 2, 3 and 4.
+
+2. NO COMMERCIAL USE. Without the owner's prior written permission you may not:
+   (a) sell, rent or license for a fee the Software or any Modified Version;
+   (b) charge for downloading, installing, activating or accessing the Software or any
+       Modified Version;
+   (c) include the Software or any Modified Version, in whole or in part, in a paid
+       product or service.
+   Voluntary, optional donations are not commercial use. Media files produced with the
+   Software are not covered by this license.
+
+3. SHARE-ALIKE — MODIFICATIONS MUST BE PUBLIC. When you make a Modified Version
+   available to anyone else, you must:
+   (a) publish its complete source code publicly and free of charge (for example in a
+       public repository), and state where it can be obtained alongside what you share;
+   (b) license the Modified Version under this same license, without adding terms that
+       restrict the recipients' rights;
+   (c) state what you changed and when.
+   A Modified Version you use only yourself and give to no one need not be published.
+
+4. ATTRIBUTION. Every copy and Modified Version must keep this copyright notice, the
+   full text of this license, and a clear statement that it is derived from Ultimate
+   Media Studio.
+
+5. TERMINATION. If you breach this license your rights end. They are reinstated if you
+   cure the breach within 30 days of being notified. People who validly received the
+   Software from you keep their rights.
+
+6. COMMERCIAL LICENSE. For commercial use, contact the owner for a separate license.
+
+7. NO WARRANTY. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED. IN NO EVENT SHALL THE OWNER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+8. THIRD-PARTY COMPONENTS. Python, PySide6/Qt, yt-dlp, FFmpeg, psutil, requests,
+   PyInstaller and others keep their own licenses and are not covered by this license.
+   See THIRD_PARTY_NOTICES.md.
+
+If the Vietnamese and English texts differ, the Vietnamese text prevails.
